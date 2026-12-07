@@ -26,7 +26,7 @@
 
 ### Hey there 👋
 
-I'm a software engineer from Albania who likes taking products from idea to production — designing the data model, building the API, and shipping a UI people actually enjoy using.
+I'm a software engineer at **UnyoCorp**, based in Albania. I like taking products from idea to production — designing the data model, building the API, and shipping a UI people actually enjoy using.
 
 My stack is TypeScript end to end: **React / Next.js** on the web, **Expo / React Native** on mobile, and **Express or FastAPI** on the server.
 
@@ -38,7 +38,6 @@ My stack is TypeScript end to end: **React / Next.js** on the web, **Expo / Reac
 | **[Croxane](https://github.com/Kledi112/croxane)** | An identity layer for the AI era: structured, person-controlled profiles that help AI systems understand who you are. Built with Next.js. |
 | **[Bramsy](https://github.com/Kledi112/Bramsy)** | Cross-marketing partnership platform with campaign playbooks, tracked links, QR codes and analytics. |
 | **[Pulse](https://github.com/Kledi112/PulseApp)** | Employee perks & engagement platform — Expo mobile app with a FastAPI + PostgreSQL backend. |
-| **[Weather App](https://github.com/Kledi112/Weather-App)** | A small vanilla JS weather app — where it all started. |
 
 ### Currently Building
 
@@ -49,3 +48,15 @@ My stack is TypeScript end to end: **React / Next.js** on the web, **Expo / Reac
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kledi112" alt="Kledi112's GitHub activity" />
 </div>
+
+### Connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/kledi-ikonomi-002275370/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/kledi112"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
+</p>
+
+<p align="center">
+  Open to freelance projects — the fastest way to reach me is <a href="https://www.linkedin.com/in/kledi-ikonomi-002275370/">LinkedIn</a> or <a href="https://x.com/kledi112">X</a>.
+</p>
+
